@@ -35,7 +35,7 @@
     {
       "company": "Olimi AI",
       "role": "Backend Engineer",
-      "dates": "May 2026 - Jul 2026",
+      "dates": "May 2026 - July 2026",
       "brief": "Developed backend architecture for a voice AI platform, integrating Soniox STT, Dograh conversational workflows, and Anthropic Batch APIs for automated call summarization."
     },
     {
@@ -54,7 +54,7 @@
   "projects": [
     {
       "name": "Voice AI Agent Platform | Olimi AI",
-      "dates": "May 2026 - Present",
+      "dates": "May 2026 - July 2026",
       "bullets": [
         "Integrated advanced Text-to-Speech (TTS) and Speech-to-Text (STT) servers, implementing the Soniox STT API to handle low-latency transcription for voice agents.",
         "Engineered an automated data pipeline using the Anthropic Batch API to process and generate accurate summaries from large volumes of call transcriptions.",
@@ -77,7 +77,7 @@
     },
     {
       "name": "Enterprise ERP & POS Platform | OrderKing Egypt",
-      "dates": "Jan 2026 - Present",
+      "dates": "Nov 2025 - Jan 2026",
       "bullets": [
         "Designed and optimized a cross-country B2B ERP and POS platform powered by Node.js, Express, and MySQL, featuring a proprietary Product Stock Location (PSL) logistics engine using CRON jobs and WebSockets.",
         "Automated physical warehouse workflows with generated scannable asset labels, and developed the secure infrastructure powering 'QuickPlate' self-ordering tablets including SaaS subscriptions and heartbeat monitoring.",
