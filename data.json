@@ -54,7 +54,7 @@
       "company": "EduLens",
       "role": "Full Stack Developer",
       "dates": "Sep 2026 - Present",
-      "brief": ""
+      "brief": "Building scalable educational platforms end-to-end, architecting multi-center backend APIs, database schemas, payment integrations, and real-time services alongside responsive React portals and analytics dashboards."
     },
     {
       "company": "Olimi AI",
@@ -76,6 +76,30 @@
     }
   ],
   "projects": [
+    {
+      "name": "Carven - Multi-Center LMS & Operations Platform | EduLens",
+      "dates": "",
+      "bullets": [
+        "Architected a multi-center LMS and center operations backend using Node.js, Express, TypeScript, Prisma ORM, and MySQL, featuring granular Role-Based Access Control (RBAC), activity auditing, and multi-center data scoping.",
+        "Engineered complex billing, monthly installment, refund, and package subscription workflows integrated with the Kashier payment gateway (with raw-body webhook signature verification) and automated system-invoicing schedulers.",
+        "Implemented real-time receipt dispatching to center print stations via Socket.IO room routing and automated student push notifications via Firebase Admin SDK (FCM).",
+        "Built a responsive admin and operations portal with React 19, TypeScript, Vite, Tailwind CSS, TanStack React Query, Zustand, and React Hook Form + Zod for student check-ins, attendance, exams, and course transfers.",
+        "Developed financial, attendance, and settlement analytics dashboards using Recharts alongside client-side PDF (jsPDF) and Excel (ExcelJS) report exports."
+      ],
+      "links": ["https://carven.edu-lens.com/"]
+    },
+    {
+      "name": "EduLens - Multi-Portal E-Learning Platform | EduLens",
+      "dates": "",
+      "bullets": [
+        "Built and maintained a three-portal e-learning platform (Student, Teacher, and Admin portals) using React 19, TypeScript, Vite, Tailwind CSS, TanStack React Query, Zustand, and React Hook Form + Zod.",
+        "Developed the Student Portal featuring career path & course discovery, HLS adaptive video streaming (hls.js) for lectures, interactive exams with Safe Exam Browser support, QR login, and checkout flows.",
+        "Engineered the Teacher Portal for managing courses, chapters, lectures, exam question banks, student exam reviews, teacher wallets/settlements, coupons, and ExcelJS sales reports.",
+        "Implemented the Admin Portal with feature-sliced modules for academies, access control, audit logs, Kashier payment tracking, virtualized tables (@tanstack/react-virtual), Recharts analytics, and PDF/Excel report exports.",
+        "Architected backend REST APIs and scheduled jobs powering Student, Teacher, Admin, and Mobile clients—handling Kashier payments, coupon engines, automated monthly teacher settlements/invoicing, WhatsApp overdue reminders, Safe Exam Browser (SEB) verification, SMS OTP recovery, and AI support chat."
+      ],
+      "links": ["https://edu-lens.com/"]
+    },
     {
       "name": "Voice AI Agent Platform | Olimi AI",
       "dates": "May 2026 - July 2026",

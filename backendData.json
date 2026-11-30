@@ -41,7 +41,7 @@
       "company": "EduLens",
       "role": "Full Stack Developer",
       "dates": "Sep 2026 - Present",
-      "brief": ""
+      "brief": "Designing and maintaining scalable backend services, relational database architectures, payment integrations, and real-time systems for educational platforms."
     },
     {
       "company": "Olimi AI",
@@ -63,6 +63,28 @@
     }
   ],
   "projects": [
+    {
+      "name": "Carven - Multi-Center LMS & Operations Platform | EduLens",
+      "dates": "",
+      "bullets": [
+        "Designed a multi-center relational schema and REST API using Node.js, Express, TypeScript, Prisma ORM, and MySQL supporting centers, academic hierarchies, courses, exams, packages, and student device binding.",
+        "Implemented granular Role-Based Access Control (RBAC), center-scoping middleware, Zod request validation, and comprehensive activity logging across administrative and student endpoints.",
+        "Engineered payment, refund, and monthly installment tracking workflows integrating the Kashier payment gateway with raw-body webhook signature verification and automated system-cost invoicing schedulers.",
+        "Built real-time print-station routing using Socket.IO for dispatching receipts to center reception PCs, and integrated Firebase Admin SDK (FCM) for targeted student push notifications."
+      ],
+      "links": ["https://carven.edu-lens.com/"]
+    },
+    {
+      "name": "EduLens - Multi-Portal E-Learning Platform | EduLens",
+      "dates": "",
+      "bullets": [
+        "Engineered backend REST APIs supporting Student, Teacher, Admin, and Mobile applications, covering course/career-path enrollments, lecture view tracking, exams, and AI support chat.",
+        "Implemented Kashier payment gateway workflows, coupon/discount engines, and automated background jobs to cancel expired pending payments.",
+        "Built automated teacher settlement and monthly invoicing pipelines, including retroactive settlement generation, pending-transfer notifications, overdue WhatsApp reminders, and account freezing for expired invoices.",
+        "Integrated Safe Exam Browser (SEB) verification endpoints and SMS OTP authentication/password recovery flows."
+      ],
+      "links": ["https://edu-lens.com/"]
+    },
     {
       "name": "Voice AI Agent Platform | Olimi AI",
       "dates": "May 2026 - July 2026",

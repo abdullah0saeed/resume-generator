@@ -36,7 +36,7 @@
       "company": "EduLens",
       "role": "Full Stack Developer",
       "dates": "Sep 2026 - Present",
-      "brief": ""
+      "brief": "Building responsive, accessible web applications, interactive analytics dashboards, and streamlined user workflows for educational and center management platforms."
     },
     {
       "company": "Olimi AI",
@@ -58,6 +58,27 @@
     }
   ],
   "projects": [
+    {
+      "name": "Carven - Multi-Center LMS & Operations Platform | EduLens",
+      "dates": "",
+      "bullets": [
+        "Built a multi-center LMS and educational operations dashboard using React 19, TypeScript, Vite, and Tailwind CSS with permission-guarded routing and dark/light theme support.",
+        "Managed server state and client workflows with TanStack React Query, Zustand, React Hook Form, and Zod for student check-ins, attendance tracking, course transfers, packages, and store management.",
+        "Implemented interactive financial and attendance analytics using Recharts, along with automated PDF (jsPDF, html2canvas-pro) and Excel (ExcelJS) report exports."
+      ],
+      "links": ["https://carven.edu-lens.com/"]
+    },
+    {
+      "name": "EduLens - Multi-Portal E-Learning Platform | EduLens",
+      "dates": "",
+      "bullets": [
+        "Developed a three-portal e-learning web suite (Student, Teacher, and Admin portals) using React 19, TypeScript, Vite, Tailwind CSS, TanStack React Query, Zustand, and React Hook Form + Zod.",
+        "Built the Student Portal with career track & course discovery, HLS adaptive video playback (hls.js), Safe Exam Browser exam flows, QR authentication, and checkout.",
+        "Created the Teacher Portal for course/lecture authoring, exam question management, student answer reviews, teacher wallet settlements, and ExcelJS reporting.",
+        "Engineered the Admin Portal featuring RBAC, audit logs, Kashier invoice/payment views, virtualized data tables (@tanstack/react-virtual), Recharts dashboards, and jsPDF/ExcelJS exports."
+      ],
+      "links": ["https://edu-lens.com/"]
+    },
     {
       "name": "Voice AI Agent Platform | Olimi AI",
       "dates": "May 2026 - July 2026",
